@@ -59,7 +59,7 @@ A **stack** is a **linear data structure** that follows the **Last-In-First-Out 
 
 4. **STOP**
 
-### CONCLUSION
+## CONCLUSION
 
 In this experiment, we successfully implemented a **stack** using a class in C++ and demonstrated the basic stack operations: **push**, **pop**, and **peek**.  
 We learned how to manage the **top pointer** to track the current element and handle boundary conditions like **stack overflow** and **underflow**.  
